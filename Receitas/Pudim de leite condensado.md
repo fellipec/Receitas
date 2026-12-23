@@ -13,10 +13,10 @@ altitude: 0.0000
 
 ## Ingredientes
 
-2 latas de leite condensado
-1 medida da lata de leite
-2 ovos + 1 gema
-1 xícara de açúcar cristal
+- 2 latas de leite condensado
+- 1 medida da lata de leite
+- 2 ovos + 1 gema
+- 1 xícara de açúcar cristal
 
 ## Preparo
 
