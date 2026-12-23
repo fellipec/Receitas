@@ -11,18 +11,18 @@ altitude: 0.0000
 
 ## Ingredientes: 
 
-1 peito de frango sem osso e sem pele
-8 fatias de bacon 
-8 tomates cereja 
-1 lata de milho verde 
-1 maço de espinafre 
-1 limão 
-1 lata de creme de leite 
-200g de cream cheese 
-20ml de caldo de galinha 
-300ml de cerveja 
-Sal a gosto 
-Pimenta-do reino preta 
+- 1 peito de frango sem osso e sem pele
+- 8 fatias de bacon
+- 8 tomates cereja
+- 1 lata de milho verde
+- 1 maço de espinafre
+- 1 limão
+- 1 lata de creme de leite
+- 200g de cream cheese
+- 20ml de caldo de galinha
+- 300ml de cerveja
+- Sal a gosto
+- Pimenta-do reino preta
 
 ## Modo de Preparo Frango: 
 
