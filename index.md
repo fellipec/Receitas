@@ -9,6 +9,7 @@
 - [Caldo Verde](Receitas/Caldo%20Verde)
 - [Chili con carne](Receitas/Chili%20con%20carne)
 - [Couve-flor gratinada](Receitas/Couve-flor%20gratinada)
+- [Creme de gorgonzola](Receitas/Creme%20de%20gorgonzola)
 - [Creamy Cole Slaw](Receitas/Creamy%20Cole%20Slaw)
 - [Feijão](Receitas/Feijão)
 - [Filé de pescada ao forno](Receitas/Filé%20de%20pescada%20ao%20forno)
