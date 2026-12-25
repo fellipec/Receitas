@@ -28,4 +28,6 @@ altitude: 0.0000
 6. Quando estiver firme, retirar do forno e levar a geladeira por pelo menos 8 horas. 
 7. Para desenformar, é só voltar a boca do fogão em fogo baixo, para que a calda derreta novamente, dispor um prato na parte de cima da forma e virar. 
 
+> **Aviso (Natal de 2026):** a calda é só com açúcar cristal. Com açúcar demerara ela amarga (o demerara queima antes de caramelizar direito) e ainda boia no pudim em vez de ficar no fundo da forma, estragando o pudim inteiro.
+
 Recortado de: http://www.projetobanquete.com/receita-de-pudim-de-leite-condensado/ 
