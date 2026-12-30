@@ -1,12 +1,12 @@
 ---
 title: Hambúrguer caseiro
-updated: 2026-12-30 20:24:32Z
+updated: 2026-12-30 20:26:25Z
 created: 2026-12-30 20:24:32Z
 ---
 
 # Hambúrguer caseiro
 
-Hambúrguer de verdade, sem o milkshake de 1.200 kcal espreitando no cardápio. Fica em torno de 550–650 kcal e sacia mais que combo de fast food.
+Fica em torno de 550–650 kcal e sacia bem.
 
 ## Ingredientes
 
